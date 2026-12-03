@@ -5,7 +5,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-uk-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-uk-light.svg" />
-  <img src="./assets/hero-uk-light.svg" alt="Сергій Стецько — Full-Stack розробник" width="100%" />
+  <img src="./assets/hero-uk-light.svg" alt="Сергій Стецко — Full-Stack розробник" width="100%" />
 </picture>
 
 > Створюю сучасні вебдодатки, надійні backend-системи, API-інтеграції та інструменти автоматизації на базі AI.
