@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Serhiy Stetsko — Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg-grad-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#131922"/>
+    </linearGradient>
+    <linearGradient id="accent-line-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#6366f1" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow-dark" cx="84%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#22d3ee" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-dark" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#30363d" fill-opacity="0.55"/>
+    </pattern>
+    <clipPath id="card-clip-dark">
+      <rect x="1" y="1" width="898" height="218" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-dark)">
+    <rect x="1" y="1" width="898" height="218" rx="16" fill="url(#bg-grad-dark)"/>
+    <rect x="1" y="1" width="898" height="218" rx="16" fill="url(#dots-dark)"/>
+    <rect x="1" y="1" width="898" height="218" rx="16" fill="url(#glow-dark)"/>
+    <rect x="1" y="1" width="898" height="2" fill="url(#accent-line-dark)"/>
+  </g>
+
+  <rect x="1" y="1" width="898" height="218" rx="16" fill="none" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Status Pill -->
+  <rect x="32" y="24" width="238" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="48" cy="38" r="4.5" fill="#22c55e" fill-opacity="0.25"/>
+  <circle cx="48" cy="38" r="3" fill="#22c55e"/>
+  <text x="60" y="42" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#c9d1d9">Available for interesting projects</text>
+
+  <!-- Location Pill -->
+  <rect x="774" y="24" width="94" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="793" cy="38" r="3" fill="#22d3ee"/>
+  <text x="804" y="42" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#8b949e">Ukraine</text>
+
+  <!-- Name & Handle -->
+  <text x="32" y="102" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5" fill="#f0f6fc">
+    Serhiy Stetsko <tspan font-size="18" font-weight="500" fill="#8b949e" dx="6">@StetskoProd</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <text x="32" y="134" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#8b949e">
+    Full-Stack Developer &#183; Backend Systems &#183; API &amp; AI Automation
+  </text>
+
+  <!-- Bento Chips -->
+  <rect x="32" y="160" width="156" height="32" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="49" cy="176" r="3" fill="#6366f1"/>
+  <text x="61" y="180" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e6edf3">Web Applications</text>
+
+  <rect x="200" y="160" width="148" height="32" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="217" cy="176" r="3" fill="#22d3ee"/>
+  <text x="229" y="180" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e6edf3">Backend &amp; APIs</text>
+
+  <rect x="360" y="160" width="158" height="32" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="377" cy="176" r="3" fill="#a855f7"/>
+  <text x="389" y="180" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e6edf3">AI-Powered Tools</text>
+</svg>
