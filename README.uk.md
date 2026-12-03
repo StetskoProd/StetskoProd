@@ -80,6 +80,53 @@
 
 ---
 
+### 📊 Аналітика GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=StetskoProd&amp;theme=github_dark&amp;animation=load" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=StetskoProd&amp;theme=github&amp;animation=load" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=StetskoProd&amp;theme=github&amp;animation=load" alt="Деталі профілю GitHub" width="100%" />
+  </picture>
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=StetskoProd&amp;theme=github_dark&amp;animation=load" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=StetskoProd&amp;theme=github&amp;animation=load" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=StetskoProd&amp;theme=github&amp;animation=load" alt="Статистика GitHub" width="100%" />
+      </picture>
+    </td>
+    <td width="50%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=StetskoProd&amp;theme=github_dark&amp;timeZone=Europe/Kyiv&amp;animation=load" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=StetskoProd&amp;theme=github&amp;timeZone=Europe/Kyiv&amp;animation=load" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=StetskoProd&amp;theme=github&amp;timeZone=Europe/Kyiv&amp;animation=load" alt="Продуктивний час" width="100%" />
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=StetskoProd&amp;theme=github_dark&amp;animation=load" />
+        <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=StetskoProd&amp;theme=github&amp;animation=load" />
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=StetskoProd&amp;theme=github&amp;animation=load" alt="Репозиторії за мовами" width="100%" />
+      </picture>
+    </td>
+    <td width="50%" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=StetskoProd&amp;theme=github-dark-blue&amp;border_radius=10&amp;background=0d1117&amp;border=30363d&amp;ring=6366f1&amp;fire=22d3ee&amp;currStreakLabel=f0f6fc" />
+        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=StetskoProd&amp;theme=default&amp;border_radius=10&amp;background=ffffff&amp;border=d0d7de&amp;ring=4f46e5&amp;fire=0284c7&amp;currStreakLabel=1f2328" />
+        <img src="https://streak-stats.demolab.com/?user=StetskoProd&amp;theme=default&amp;border_radius=10&amp;background=ffffff&amp;border=d0d7de&amp;ring=4f46e5&amp;fire=0284c7&amp;currStreakLabel=1f2328" alt="Серія комітів GitHub" width="100%" />
+      </picture>
+    </td>
+  </tr>
+</table>
+
+---
+
 <p align="center">
   <a href="https://github.com/StetskoProd">
     <img src="https://img.shields.io/badge/GitHub-StetskoProd-1f2328?style=flat-square&amp;logo=github&amp;logoColor=ffffff" alt="GitHub" />
@@ -87,6 +134,7 @@
   <a href="https://stetskoprod.github.io">
     <img src="https://img.shields.io/badge/Website-stetskoprod.github.io-1f2328?style=flat-square&amp;logo=googlechrome&amp;logoColor=22d3ee" alt="Website" />
   </a>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=StetskoProd.StetskoProd&amp;left_color=%231f2328&amp;right_color=%234f46e5&amp;left_text=Profile%20Views" alt="Перегляди профілю" />
 </p>
 
 <!--
